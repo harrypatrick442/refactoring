@@ -1,0 +1,12 @@
+/RemoveUnwantedDependencies/bin
+/ProjectReferencesCorrector/obj
+/RefactoringCore/obj
+/Nothing/obj
+/RemoveUnwantedDependencies/obj
+/ProjectReferencesCorrector/bin
+/SolutionProjectReferencesCorrector/bin
+/SolutionProjectReferencesCorrector/obj
+/.vs
+/SolutionProjectReferencesCorrector/.vs
+*.dll
+/RefactoringCore/bin
